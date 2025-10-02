@@ -1,0 +1,2058 @@
+[
+  {
+    "pregunta": "Según la definición admitida, el fuego es un proceso de combustión caracterizado principalmente por:",
+    "opciones": [
+      "La liberación de vapor de agua sin intercambio de energía.",
+      "La emisión de calor, humo y llamas en una reacción de oxidación.",
+      "Una descomposición endotérmica sin transferencia de masa."
+    ],
+    "correcta": 1,
+    "tema": "2.1 Teoría del fuego — Definición y normativa",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "La emisión de calor, humo y llamas en una reacción de oxidación. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Definición y normativa)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Definición y normativa",
+    "id": "madrid_teoria_del_fuego_a50e3d"
+  },
+  {
+    "pregunta": "En una combustión, ¿qué papel desempeña el comburente?",
+    "opciones": [
+      "Es la sustancia que siempre permanece inerte durante la reacción.",
+      "Es el material que aporta la energía de activación mecánica.",
+      "Es la sustancia que permite la oxidación, habitualmente el oxígeno del aire."
+    ],
+    "correcta": 2,
+    "tema": "2.1 Teoría del fuego — Definición y normativa",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Es la sustancia que permite la oxidación, habitualmente el oxígeno del aire. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Definición y normativa)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Definición y normativa",
+    "id": "madrid_teoria_del_fuego_6aa378"
+  },
+  {
+    "pregunta": "Para que se inicie el fuego se requieren tres elementos básicos:",
+    "opciones": [
+      "Combustible, humedad y un catalizador metálico.",
+      "Comburente, llama piloto y un gas inerte de barrera.",
+      "Combustible, comburente y energía de activación suficiente."
+    ],
+    "correcta": 2,
+    "tema": "Triángulo y tetraedro del fuego",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Combustible, comburente y energía de activación suficiente. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Triángulo del fuego)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Triángulo del fuego",
+    "id": "madrid_teoria_del_fuego_8e72eb"
+  },
+  {
+    "pregunta": "El tetraedro del fuego añade al triángulo clásico el factor de:",
+    "opciones": [
+      "La presencia de brasas en estado incandescente.",
+      "La difusión de humo por convección forzada.",
+      "La reacción en cadena de la combustión."
+    ],
+    "correcta": 2,
+    "tema": "Triángulo y tetraedro del fuego",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "La reacción en cadena de la combustión. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Tetraedro del fuego)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Tetraedro del fuego",
+    "id": "madrid_teoria_del_fuego_d2f600"
+  },
+  {
+    "pregunta": "Una sustancia inflamable, respecto a una simplemente combustible, se caracteriza por:",
+    "opciones": [
+      "Poseer un punto de ignición necesariamente superior al agua.",
+      "Emitir con facilidad vapores que arden en presencia de calor y oxígeno.",
+      "No necesitar aporte de energía para iniciar la combustión."
+    ],
+    "correcta": 1,
+    "tema": "Combustible y comburente",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Emitir con facilidad vapores que arden en presencia de calor y oxígeno. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Propiedades del combustible)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Propiedades del combustible",
+    "id": "madrid_teoria_del_fuego_bedded"
+  },
+  {
+    "pregunta": "El punto de inflamación de un líquido combustible es:",
+    "opciones": [
+      "La temperatura mínima a la que emite vapores capaces de encenderse.",
+      "La temperatura a la que el líquido se solidifica con aporte de oxígeno.",
+      "La presión mínima a la que se apaga la llama visible."
+    ],
+    "correcta": 0,
+    "tema": "Combustible y comburente",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "La temperatura mínima a la que emite vapores capaces de encenderse. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Propiedades del combustible)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Propiedades del combustible",
+    "id": "madrid_teoria_del_fuego_d3a743"
+  },
+  {
+    "pregunta": "La pirólisis en combustibles sólidos se entiende como:",
+    "opciones": [
+      "La oxidación directa del sólido sin producción de vapores.",
+      "La evaporación física del sólido a temperatura ambiente.",
+      "La descomposición química por calor que genera gases combustibles."
+    ],
+    "correcta": 2,
+    "tema": "Pirólisis y vaporización",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "La descomposición química por calor que genera gases combustibles. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Transformaciones previas a la combustión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Transformaciones previas a la combustión",
+    "id": "madrid_teoria_del_fuego_247d68"
+  },
+  {
+    "pregunta": "En combustibles líquidos, la llama procede de:",
+    "opciones": [
+      "La ignición del líquido en masa sin fase gaseosa.",
+      "La oxidación de la superficie sólida adherida al recipiente.",
+      "La combustión de los vapores generados por vaporización previa."
+    ],
+    "correcta": 2,
+    "tema": "Pirólisis y vaporización",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "La combustión de los vapores generados por vaporización previa. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Transformaciones previas a la combustión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Transformaciones previas a la combustión",
+    "id": "madrid_teoria_del_fuego_00228c"
+  },
+  {
+    "pregunta": "La combustión con llama se caracteriza por desarrollarse:",
+    "opciones": [
+      "En fase sólida, sin luz visible y solo con emisión de humo.",
+      "En fase líquida exclusivamente, sin desprendimiento de gases.",
+      "Íntegramente en fase gaseosa, con emisión de calor, luz y gases."
+    ],
+    "correcta": 2,
+    "tema": "Tipos de combustión: con llama, latente, incandescente",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Íntegramente en fase gaseosa, con emisión de calor, luz y gases. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Tipos de combustión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Tipos de combustión",
+    "id": "madrid_teoria_del_fuego_3ba8fd"
+  },
+  {
+    "pregunta": "La combustión latente se define por:",
+    "opciones": [
+      "Una reacción inmediata con frente sónico y onda de choque. (según el contexto descrito)",
+      "Una oxidación lenta sin llama visible que suele detectarse por humo y aumento de temperatura.",
+      "Una combustión con emisión intensa de luz en fase gaseosa. (según el contexto descrito)"
+    ],
+    "correcta": 1,
+    "tema": "Tipos de combustión: con llama, latente, incandescente",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Una oxidación lenta sin llama visible que suele detectarse por humo y aumento de temperatura. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Tipos de combustión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Tipos de combustión",
+    "id": "madrid_teoria_del_fuego_e0f996"
+  },
+  {
+    "pregunta": "La combustión incandescente se manifiesta como:",
+    "opciones": [
+      "Oxidación sin llama con emisión de luz visible en forma de ascuas.",
+      "Reacción de premezcla con velocidad detonante. (según el contexto descrito)",
+      "Oxidación lenta con ausencia total de radiación luminosa."
+    ],
+    "correcta": 0,
+    "tema": "Tipos de combustión: con llama, latente, incandescente",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Oxidación sin llama con emisión de luz visible en forma de ascuas. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Tipos de combustión: con llama, latente, incandescente)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Tipos de combustión: con llama, latente, incandescente",
+    "id": "madrid_teoria_del_fuego_a7a82f"
+  },
+  {
+    "pregunta": "La combustión espontánea es aquella que:",
+    "opciones": [
+      "Solo puede producirse en gases pesados halogenados. (según el contexto descrito)",
+      "Requiere siempre chispa eléctrica o llama piloto continua. (según el contexto descrito)",
+      "Se inicia sin aporte de calor externo suficiente, por acumulación de energía interna."
+    ],
+    "correcta": 2,
+    "tema": "Tipos de combustión: con llama, latente, incandescente",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Se inicia sin aporte de calor externo suficiente, por acumulación de energía interna. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Tipos de combustión: con llama, latente, incandescente)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Tipos de combustión: con llama, latente, incandescente",
+    "id": "madrid_teoria_del_fuego_f5190d"
+  },
+  {
+    "pregunta": "En función de la velocidad de reacción, una deflagración es:",
+    "opciones": [
+      "Una onda de combustión cuyo frente avanza a velocidad subsónica.",
+      "Una onda de combustión con frente sónico o supersónico.",
+      "Una reacción sin propagación de frente de llama."
+    ],
+    "correcta": 0,
+    "tema": "Deflagración, detonación, explosión",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Una onda de combustión cuyo frente avanza a velocidad subsónica. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Deflagración, detonación, explosión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Deflagración, detonación, explosión",
+    "id": "madrid_teoria_del_fuego_d71333"
+  },
+  {
+    "pregunta": "La detonación se diferencia de la deflagración porque:",
+    "opciones": [
+      "No existe llama y el proceso es endotérmico. (según el contexto descrito)",
+      "Solo ocurre en combustibles líquidos de alto punto de fusión. (según el contexto descrito)",
+      "El frente de combustión avanza a velocidad sónica o supersónica, asociado a onda de choque."
+    ],
+    "correcta": 2,
+    "tema": "Deflagración, detonación, explosión",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "El frente de combustión avanza a velocidad sónica o supersónica, asociado a onda de choque. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Deflagración, detonación, explosión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Deflagración, detonación, explosión",
+    "id": "madrid_teoria_del_fuego_66f1dc"
+  },
+  {
+    "pregunta": "Una explosión puede definirse como:",
+    "opciones": [
+      "Una liberación súbita de gas a alta presión con generación de onda de choque.",
+      "Una oxidación lenta sin variación de presión ambiente.",
+      "Un cambio de estado endotérmico sin transmisión de energía."
+    ],
+    "correcta": 0,
+    "tema": "Deflagración, detonación, explosión",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Una liberación súbita de gas a alta presión con generación de onda de choque. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Deflagración, detonación, explosión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Deflagración, detonación, explosión",
+    "id": "madrid_teoria_del_fuego_3501bd"
+  },
+  {
+    "pregunta": "Entre los productos de la combustión se encuentran principalmente:",
+    "opciones": [
+      "Gases, humo, calor y luz en distinta proporción.",
+      "Solo dióxido de carbono en todos los escenarios.",
+      "Agua líquida, hielo y sólidos neutros exclusivamente."
+    ],
+    "correcta": 0,
+    "tema": "Productos de la combustión",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Gases, humo, calor y luz en distinta proporción. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Productos de la combustión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Productos de la combustión",
+    "id": "madrid_teoria_del_fuego_c3bcaf"
+  },
+  {
+    "pregunta": "El humo puede considerarse como:",
+    "opciones": [
+      "Un gas puro cuya composición es invariable. (según el contexto descrito)",
+      "Un sólido en suspensión sin fase gaseosa asociada.",
+      "Una dispersión de partículas y gases procedentes de la combustión."
+    ],
+    "correcta": 2,
+    "tema": "Productos de la combustión",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Una dispersión de partículas y gases procedentes de la combustión. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Productos de la combustión)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Productos de la combustión",
+    "id": "madrid_teoria_del_fuego_781536"
+  },
+  {
+    "pregunta": "Los fuegos clase A se asocian a:",
+    "opciones": [
+      "Gases inflamables como propano o hidrógeno. (según el contexto descrito)",
+      "Combustibles sólidos de naturaleza orgánica que forman brasa (madera, papel, tejidos).",
+      "Líquidos inflamables que no producen brasas (gasolina, disolventes)."
+    ],
+    "correcta": 1,
+    "tema": "Clasificación de incendios (EN 2): A, B, C, D, F",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Combustibles sólidos de naturaleza orgánica que forman brasa (madera, papel, tejidos). Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Clasificación de incendios (EN 2): A, B, C, D, F)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Clasificación de incendios (EN 2): A, B, C, D, F",
+    "id": "madrid_teoria_del_fuego_9fce57"
+  },
+  {
+    "pregunta": "Los fuegos clase B corresponden a:",
+    "opciones": [
+      "Metales pirofóricos como sodio o magnesio. (según el contexto descrito)",
+      "Sólidos orgánicos con alto punto de fusión que generan ascuas.",
+      "Líquidos inflamables o sólidos licuables que no forman brasa."
+    ],
+    "correcta": 2,
+    "tema": "Clasificación de incendios (EN 2): A, B, C, D, F",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Líquidos inflamables o sólidos licuables que no forman brasa. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Clasificación de incendios (EN 2): A, B, C, D, F)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Clasificación de incendios (EN 2): A, B, C, D, F",
+    "id": "madrid_teoria_del_fuego_c00030"
+  },
+  {
+    "pregunta": "Los fuegos clase C se originan en:",
+    "opciones": [
+      "Metales combustibles ligeros. (según el contexto descrito)",
+      "Aceites y grasas de cocina a alta temperatura.",
+      "Gases inflamables como propano, butano o hidrógeno."
+    ],
+    "correcta": 2,
+    "tema": "Clasificación de incendios (EN 2): A, B, C, D, F",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Gases inflamables como propano, butano o hidrógeno. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Clasificación de incendios (EN 2): A, B, C, D, F)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Clasificación de incendios (EN 2): A, B, C, D, F",
+    "id": "madrid_teoria_del_fuego_13781e"
+  },
+  {
+    "pregunta": "Los fuegos clase D se asocian a:",
+    "opciones": [
+      "Metales combustibles (magnesio, sodio, potasio).",
+      "Combustibles sólidos orgánicos que forman brasa.",
+      "Aceites y grasas vegetales. (según el contexto descrito)"
+    ],
+    "correcta": 0,
+    "tema": "Clasificación de incendios (EN 2): A, B, C, D, F",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Metales combustibles (magnesio, sodio, potasio). Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Clasificación de incendios (EN 2): A, B, C, D, F)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Clasificación de incendios (EN 2): A, B, C, D, F",
+    "id": "madrid_teoria_del_fuego_395672"
+  },
+  {
+    "pregunta": "La clase F de fuego hace referencia a:",
+    "opciones": [
+      "Líquidos criogénicos sometidos a vaporización rápida.",
+      "Gases inflamables empleados en calderas industriales.",
+      "Aceites y grasas de cocina en aparatos de preparación de alimentos."
+    ],
+    "correcta": 2,
+    "tema": "Clasificación de incendios (EN 2): A, B, C, D, F",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Aceites y grasas de cocina en aparatos de preparación de alimentos. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Clasificación de incendios (EN 2): A, B, C, D, F)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Clasificación de incendios (EN 2): A, B, C, D, F",
+    "id": "madrid_teoria_del_fuego_82ff73"
+  },
+  {
+    "pregunta": "La evolución de un incendio suele describirse mediante las fases de:",
+    "opciones": [
+      "Ignición, solidificación, fusión y disipación.",
+      "Inicio, desarrollo, propagación y extinción.",
+      "Inicio, detonación, implosión y enfriamiento adiabático."
+    ],
+    "correcta": 1,
+    "tema": "Fases de un incendio",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Inicio, desarrollo, propagación y extinción. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Fases de un incendio)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Fases de un incendio",
+    "id": "madrid_teoria_del_fuego_23e117"
+  },
+  {
+    "pregunta": "En la fase de desarrollo del incendio:",
+    "opciones": [
+      "El frente de llama se vuelve subsónico y no se propaga. (según el contexto descrito)",
+      "La disponibilidad de oxígeno permite combustión intensa y aumento rápido de temperatura.",
+      "La temperatura cae por debajo del punto de inflamación y se apaga el foco."
+    ],
+    "correcta": 1,
+    "tema": "Fases de un incendio",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "La disponibilidad de oxígeno permite combustión intensa y aumento rápido de temperatura. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Fases de un incendio)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Fases de un incendio",
+    "id": "madrid_teoria_del_fuego_da5d23"
+  },
+  {
+    "pregunta": "El término 'conato' se aplica a:",
+    "opciones": [
+      "Un incendio incipiente que puede ser sofocado con extintores estándar.",
+      "Un incendio generalizado fuera de control en toda la instalación.",
+      "Una combustión latente sin emisión de calor. (según el contexto descrito)"
+    ],
+    "correcta": 0,
+    "tema": "Fases de un incendio",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Un incendio incipiente que puede ser sofocado con extintores estándar. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Fases de un incendio)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Fases de un incendio",
+    "id": "madrid_teoria_del_fuego_077c0c"
+  },
+  {
+    "pregunta": "La transferencia de calor en incendios se produce principalmente por:",
+    "opciones": [
+      "Conducción, convección y radiación actuando de forma combinada.",
+      "Convección únicamente, independientemente del material.",
+      "Radiación exclusivamente a través de superficies reflectantes."
+    ],
+    "correcta": 0,
+    "tema": "Teoría del calor aplicada al fuego",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Conducción, convección y radiación actuando de forma combinada. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Teoría del calor aplicada al fuego)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Teoría del calor aplicada al fuego",
+    "id": "madrid_teoria_del_fuego_1d3b77"
+  },
+  {
+    "pregunta": "Un aumento de la radiación térmica en un compartimento favorece:",
+    "opciones": [
+      "La reducción del riesgo de flashover al absorber calor el humo.",
+      "La ignición de materiales no afectados por precalentamiento a distancia.",
+      "La extinción espontánea de brasas por enfriamiento radiativo."
+    ],
+    "correcta": 1,
+    "tema": "Teoría del calor aplicada al fuego",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "La ignición de materiales no afectados por precalentamiento a distancia. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Teoría del calor aplicada al fuego)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Teoría del calor aplicada al fuego",
+    "id": "madrid_teoria_del_fuego_cf5401"
+  },
+  {
+    "pregunta": "La energía de activación en la ignición se entiende como:",
+    "opciones": [
+      "La temperatura máxima que tolera un combustible sin descomponerse.",
+      "El aporte energético mínimo necesario para iniciar la reacción de combustión.",
+      "La velocidad de propagación de llama a través de un gas inerte."
+    ],
+    "correcta": 1,
+    "tema": "Energía de activación y propagación",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "El aporte energético mínimo necesario para iniciar la reacción de combustión. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Energía de activación y propagación)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Energía de activación y propagación",
+    "id": "madrid_teoria_del_fuego_414f23"
+  },
+  {
+    "pregunta": "En combustibles porosos, la combustión latente:",
+    "opciones": [
+      "Siempre requiere chispa continua por su baja reactividad. (según el contexto descrito)",
+      "Se extingue sola al no producir calor. (según el contexto descrito)",
+      "Puede propagarse en ausencia de llama visible, detectándose por humo y aumento de temperatura."
+    ],
+    "correcta": 2,
+    "tema": "Tipos de combustión: con llama, latente, incandescente",
+    "categoria": "teoria_del_fuego",
+    "explicacion": "Puede propagarse en ausencia de llama visible, detectándose por humo y aumento de temperatura. Es la opción coherente con la descripción del apartado. Las alternativas confunden términos o condiciones que no son las indicadas. (Sección: Tipos de combustión: con llama, latente, incandescente)",
+    "referencia": "2.1 TEORÍA DEL FUEGO.pdf — Tipos de combustión: con llama, latente, incandescente",
+    "id": "madrid_teoria_del_fuego_2bb2f6"
+  },
+    {
+      "id": "1",
+      "tema": "Composición de la materia",
+      "pregunta": "Según el texto, ¿qué porcentaje aproximado de oxígeno contiene la atmósfera terrestre?",
+      "opciones": [
+        "21 %",
+        "79 %",
+        "0,02 %"
+      ],
+      "correcta": 0,
+      "Explicación": "La atmósfera está compuesta por 21 % de oxígeno, 79 % de nitrógeno y 0,02 % de otros gases.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "2",
+      "tema": "Moléculas y átomos",
+      "pregunta": "¿Qué partícula subatómica carece de carga eléctrica según el manual?",
+      "opciones": [
+        "Electrón",
+        "Protón",
+        "Neutrón"
+      ],
+      "correcta": 2,
+      "Explicación": "El neutrón es una partícula subatómica contenida en el núcleo atómico que carece de carga eléctrica.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "3",
+      "tema": "Sustancias y fórmulas químicas",
+      "pregunta": "¿Qué representa la fórmula H2O en el texto?",
+      "opciones": [
+        "Dos átomos de hidrógeno y uno de oxígeno",
+        "Cuatro átomos de carbono y diez de hidrógeno",
+        "Un átomo de carbono y dos de oxígeno"
+      ],
+      "correcta": 0,
+      "Explicación": "La molécula de agua está formada por dos átomos de hidrógeno y uno de oxígeno: H2O.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "4",
+      "tema": "Reacciones físicas",
+      "pregunta": "Cuando el agua se evapora y pasa de líquido a gas, ¿qué tipo de cambio se produce?",
+      "opciones": [
+        "Cambio físico: cambian propiedades pero no aparece una nueva sustancia",
+        "Cambio químico: se forman productos distintos",
+        "Cambio nuclear: se altera el núcleo del átomo"
+      ],
+      "correcta": 0,
+      "Explicación": "Una reacción física cambia el estado de la materia sin formar una nueva sustancia; ejemplo: agua líquida a vapor.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "5",
+      "tema": "Reacciones químicas",
+      "pregunta": "¿Qué ocurre con las sustancias iniciales en una reacción química?",
+      "opciones": [
+        "Se conservan sin cambios y solo varía el estado físico",
+        "Se transforman en otras sustancias con propiedades diferentes",
+        "Cambian de temperatura pero no de composición"
+      ],
+      "correcta": 1,
+      "Explicación": "Una reacción química transforma los reactivos en productos con propiedades diferentes.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "6",
+      "tema": "Reacciones endotérmicas y exotérmicas",
+      "pregunta": "¿Qué caracteriza a una reacción exotérmica según el resumen del manual?",
+      "opciones": [
+        "Aumenta la energía interna del sistema al absorber calor",
+        "Disminuye la energía interna del sistema y se desprende energía en forma de calor",
+        "No hay intercambio de energía con el entorno"
+      ],
+      "correcta": 1,
+      "Explicación": "Si disminuye la energía interna del sistema, se desprende energía: reacción exotérmica.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "7",
+      "tema": "Reacción redox / Fuego",
+      "pregunta": "En la combustión, ¿qué rol desempeñan comburente y combustible?",
+      "opciones": [
+        "El comburente actúa como oxidante y el combustible como reductor",
+        "Ambos son reductores",
+        "Ambos son oxidantes"
+      ],
+      "correcta": 0,
+      "Explicación": "El fuego es una reacción de oxidación-reducción: el comburente (oxidante) y el combustible (reductor).",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "8",
+      "tema": "Llamas",
+      "pregunta": "¿Dónde se alcanzan las temperaturas más altas en la llama y tiene lugar la combustión completa?",
+      "opciones": [
+        "Zona interna, fría y oscura",
+        "Zona externa, poco luminosa",
+        "Zona media, muy luminosa por falta de oxígeno"
+      ],
+      "correcta": 1,
+      "Explicación": "La zona externa es poco luminosa y alcanza los valores máximos de temperatura; allí la combustión es completa.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "9",
+      "tema": "Humo",
+      "pregunta": "¿Qué color de humo suele asociarse a fuegos de gran carga térmica y poco aporte de oxígeno, típicos de derivados del petróleo?",
+      "opciones": [
+        "Blanco",
+        "Negro",
+        "Violeta"
+      ],
+      "correcta": 1,
+      "Explicación": "El humo negro indica fuegos de gran carga térmica, normalmente con poco oxígeno, generados por fibras sintéticas o derivados del petróleo.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "10",
+      "tema": "Calor y temperatura",
+      "pregunta": "¿Cuál es la diferencia esencial entre calor y temperatura según el manual?",
+      "opciones": [
+        "El calor es energía transferida por diferencia de temperatura; la temperatura mide el estado térmico del cuerpo",
+        "El calor y la temperatura son equivalentes y se miden igual",
+        "La temperatura es energía que se transfiere; el calor solo la mide"
+      ],
+      "correcta": 0,
+      "Explicación": "El calor es el proceso de transferencia de energía por diferencia de temperatura; la temperatura es una propiedad que indica el estado térmico.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+  {
+    "id": "1",
+    "tema": "Composición de la materia",
+    "pregunta": "Según el texto, ¿qué porcentaje aproximado de oxígeno contiene la atmósfera terrestre?",
+    "opciones": [
+      "21 %",
+      "79 %",
+      "0,02 %"
+    ],
+    "correcta": 0,
+    "Explicación": "La atmósfera está compuesta por 21 % de oxígeno, 79 % de nitrógeno y 0,02 % de otros gases.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "2",
+    "tema": "Gases inertes",
+    "pregunta": "¿Cuáles se citan como gases inertes más comunes en la atmósfera?",
+    "opciones": [
+      "Oxígeno y dióxido de carbono",
+      "Nitrógeno y gases nobles",
+      "Ozono y hidrógeno"
+    ],
+    "correcta": 1,
+    "Explicación": "Los gases inertes más comunes son el nitrógeno y los gases nobles, por su configuración electrónica estable.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "3",
+    "tema": "Partículas subatómicas",
+    "pregunta": "¿Qué partícula subatómica posee carga eléctrica negativa?",
+    "opciones": [
+      "Neutrón",
+      "Protón",
+      "Electrón"
+    ],
+    "correcta": 2,
+    "Explicación": "El electrón tiene carga negativa; el protón positiva y el neutrón carece de carga.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "4",
+    "tema": "Número atómico",
+    "pregunta": "El número atómico de un elemento lo determina el número de…",
+    "opciones": [
+      "Protones en el núcleo",
+      "Electrones en la última capa",
+      "Neutrones en el núcleo"
+    ],
+    "correcta": 0,
+    "Explicación": "El número de protones del núcleo determina el número atómico del elemento.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "5",
+    "tema": "Neutrón",
+    "pregunta": "¿Qué característica distingue al neutrón?",
+    "opciones": [
+      "Tiene carga positiva",
+      "Carece de carga eléctrica",
+      "Tiene carga negativa"
+    ],
+    "correcta": 1,
+    "Explicación": "El neutrón está en el núcleo y no tiene carga eléctrica.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "6",
+    "tema": "Sustancias",
+    "pregunta": "Una sustancia, según el manual, es…",
+    "opciones": [
+      "Cualquier objeto que contenga carbono e hidrógeno",
+      "Un conjunto de mezclas de composición variable",
+      "Cualquier materia con composición química invariable y rasgos definidos"
+    ],
+    "correcta": 2,
+    "Explicación": "Se denomina sustancia a la materia con características definidas y composición química invariable.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "7",
+    "tema": "Fórmulas químicas",
+    "pregunta": "¿Qué representa la fórmula H2O?",
+    "opciones": [
+      "Dos átomos de hidrógeno y uno de oxígeno",
+      "Cuatro átomos de carbono y diez de hidrógeno",
+      "Un átomo de carbono y dos de oxígeno"
+    ],
+    "correcta": 0,
+    "Explicación": "El agua se compone de dos átomos de hidrógeno y uno de oxígeno (H2O).",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "8",
+    "tema": "Fórmulas químicas",
+    "pregunta": "Según el texto, la fórmula del butano es…",
+    "opciones": [
+      "CH4",
+      "C4H10",
+      "C2H6"
+    ],
+    "correcta": 1,
+    "Explicación": "Se indica que el butano tiene fórmula C4H10 (4 carbonos y 10 hidrógenos).",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "9",
+    "tema": "Reacciones físicas",
+    "pregunta": "El paso de agua líquida a vapor por evaporación es un ejemplo de…",
+    "opciones": [
+      "Reacción nuclear",
+      "Reacción química",
+      "Reacción física"
+    ],
+    "correcta": 2,
+    "Explicación": "En una reacción física cambia el estado sin formarse una nueva sustancia.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "10",
+    "tema": "Reacciones químicas",
+    "pregunta": "¿Cuál de los siguientes casos describe una reacción química?",
+    "opciones": [
+      "Oxidación del hierro al reaccionar con oxígeno",
+      "Fusión del hielo",
+      "Compresión de un gas"
+    ],
+    "correcta": 0,
+    "Explicación": "La reacción del hierro con el oxígeno produce óxido de hierro: cambia la composición.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "11",
+    "tema": "Reacciones químicas",
+    "pregunta": "En una reacción química, las sustancias iniciales…",
+    "opciones": [
+      "Solo cambian de estado",
+      "Se transforman en otras con propiedades diferentes",
+      "Permanecen idénticas"
+    ],
+    "correcta": 1,
+    "Explicación": "Los reactivos se transforman en productos con propiedades diferentes.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "12",
+    "tema": "Reacciones nucleares",
+    "pregunta": "¿Qué distingue a una reacción nuclear de una reacción química?",
+    "opciones": [
+      "Absorben siempre poca energía",
+      "Solo intervienen electrones",
+      "Cambia la constitución del núcleo atómico"
+    ],
+    "correcta": 2,
+    "Explicación": "En las reacciones nucleares cambia el núcleo y pueden participar protones y neutrones.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "13",
+    "tema": "Fisión nuclear",
+    "pregunta": "La fisión nuclear consiste en…",
+    "opciones": [
+      "La descomposición de un núcleo pesado en otros más pequeños, liberando energía",
+      "La unión de dos núcleos ligeros para formar uno más pesado",
+      "La ruptura de enlaces químicos por calor"
+    ],
+    "correcta": 0,
+    "Explicación": "La fisión descompone núcleos pesados y libera gran cantidad de energía y neutrones.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "14",
+    "tema": "Fusión nuclear",
+    "pregunta": "La fusión nuclear se define como…",
+    "opciones": [
+      "La rotura de enlaces en un hidrocarburo",
+      "La unión de dos núcleos ligeros para formar otro más pesado",
+      "La pérdida de electrones por un metal"
+    ],
+    "correcta": 1,
+    "Explicación": "Dos núcleos ligeros se unen para formar uno más pesado, con liberación de energía.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "15",
+    "tema": "Endotérmica/Exotérmica",
+    "pregunta": "Según el resumen del manual, si disminuye la energía interna del sistema, la reacción es…",
+    "opciones": [
+      "Atermal",
+      "Endotérmica",
+      "Exotérmica"
+    ],
+    "correcta": 2,
+    "Explicación": "Disminución de energía interna implica desprendimiento de energía: reacción exotérmica.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "16",
+    "tema": "Definición de fuego (UNE 23026)",
+    "pregunta": "La norma UNE 23026 define el fuego como…",
+    "opciones": [
+      "Una combustión con emisión de calor, humo y llamas",
+      "Una reacción endotérmica sin luz",
+      "Una oxidación lenta sin desprendimiento de gases"
+    ],
+    "correcta": 0,
+    "Explicación": "Se define como combustión caracterizada por emisión de calor, humo y llamas.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "17",
+    "tema": "Reacción redox",
+    "pregunta": "En la combustión, ¿qué papel desempeñan comburente y combustible?",
+    "opciones": [
+      "Ambos son reductores",
+      "El comburente es oxidante y el combustible reductor",
+      "Ambos son oxidantes"
+    ],
+    "correcta": 1,
+    "Explicación": "El fuego es una reacción redox: comburente (oxidante) y combustible (reductor).",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "18",
+    "tema": "Combustión con llama",
+    "pregunta": "La combustión con llama se desarrolla…",
+    "opciones": [
+      "Solo en fase líquida",
+      "En fase sólida exclusivamente",
+      "Íntegramente en fase gaseosa"
+    ],
+    "correcta": 2,
+    "Explicación": "La combustión con llama es gaseosa y produce calor, luz y gases.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "19",
+    "tema": "Combustión latente",
+    "pregunta": "La combustión latente se caracteriza por…",
+    "opciones": [
+      "Oxidación lenta sin llama, que se propaga en combustibles porosos",
+      "Fuerte emisión de luz y gases en fase gaseosa",
+      "Explosión súbita con onda de choque"
+    ],
+    "correcta": 0,
+    "Explicación": "No tiene llama; es exotérmica y se propaga en materiales porosos como madera o carbón.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "20",
+    "tema": "Combustión incandescente",
+    "pregunta": "¿Qué rasgo define la combustión incandescente?",
+    "opciones": [
+      "Con llama azul por exceso de oxígeno",
+      "Sin llama, con emisión de luz visible (ascuas)",
+      "Con detonación supersónica"
+    ],
+    "correcta": 1,
+    "Explicación": "Es una combustión sin llama que emite luz visible en forma de incandescencia o ascuas.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "21",
+    "tema": "Combustión espontánea",
+    "pregunta": "La combustión espontánea es la que…",
+    "opciones": [
+      "Solo ocurre en gases",
+      "Requiere chispa constante",
+      "Se inicia sin aporte de calor externo"
+    ],
+    "correcta": 2,
+    "Explicación": "El texto la define como combustión que se inicia sin aporte de calor externo.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "22",
+    "tema": "Deflagración vs detonación",
+    "pregunta": "Una deflagración se caracteriza porque el frente de combustión avanza a velocidad…",
+    "opciones": [
+      "Subsónica",
+      "Sónica",
+      "Supersónica"
+    ],
+    "correcta": 0,
+    "Explicación": "El texto diferencia deflagración (subsónica) de detonación (sónica o supersónica).",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "23",
+    "tema": "Productos de la combustión",
+    "pregunta": "Entre los productos de la combustión se incluyen…",
+    "opciones": [
+      "Solo calor y agua",
+      "Calor, humo, gases y radiación luminosa",
+      "Únicamente gas carbónico"
+    ],
+    "correcta": 1,
+    "Explicación": "El manual enumera calor, humo, gases de combustión y radiación luminosa como productos.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "24",
+    "tema": "Humo",
+    "pregunta": "¿Cuál es una afirmación correcta sobre el humo según el texto?",
+    "opciones": [
+      "Es siempre de color negro independientemente del combustible",
+      "Solo está formado por vapor de agua y no es inflamable",
+      "Está formado por partículas sólidas y líquidas en suspensión y puede ser inflamable en condiciones adecuadas"
+    ],
+    "correcta": 2,
+    "Explicación": "Se define como partículas sólidas y líquidas en suspensión; con calor y oxígeno adecuados el humo puede ser inflamable.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "25",
+    "tema": "Color del humo",
+    "pregunta": "El humo negro suele indicar…",
+    "opciones": [
+      "Fuegos de gran carga térmica con poco aporte de oxígeno",
+      "Fuegos con gran presencia de vapor de agua",
+      "Combustiones de celulosa con exceso de oxígeno"
+    ],
+    "correcta": 0,
+    "Explicación": "El humo negro se asocia a gran carga térmica y poco oxígeno, típico de derivados del petróleo o cauchos.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "26",
+    "tema": "Humo blanco",
+    "pregunta": "El humo blanco suele indicar…",
+    "opciones": [
+      "Déficit de oxígeno y presencia de cauchos",
+      "Combustión libre con gran presencia de O2 y predominio de vapor de agua",
+      "Presencia de yodo"
+    ],
+    "correcta": 1,
+    "Explicación": "El color blanco indica combustibles que arden libremente, con gran presencia de oxígeno, y humo compuesto en gran parte por vapor de agua.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "27",
+    "tema": "Humo de color",
+    "pregunta": "Según el texto, el humo azul está asociado a…",
+    "opciones": [
+      "Compuestos con azufre",
+      "Compuestos con yodo",
+      "Hidrocarburos"
+    ],
+    "correcta": 2,
+    "Explicación": "El humo azul se asocia a hidrocarburos; el violeta a yodo y el amarillo a compuestos con azufre.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "28",
+    "tema": "Llama (definición)",
+    "pregunta": "¿Cómo define la ISO 13943 la llama?",
+    "opciones": [
+      "Zona de combustión en fase gaseosa, usualmente con emisión de luz",
+      "Reacción sin emisión lumínica",
+      "Únicamente chispas provenientes del sólido"
+    ],
+    "correcta": 0,
+    "Explicación": "La norma la define como zona de combustión gaseosa con emisión de luz.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "29",
+    "tema": "Zonas de la llama",
+    "pregunta": "¿En qué zona de la llama se alcanzan las mayores temperaturas y la combustión es completa?",
+    "opciones": [
+      "Zona interna",
+      "Zona externa",
+      "Zona media"
+    ],
+    "correcta": 1,
+    "Explicación": "La zona externa es poco luminosa, alcanza las temperaturas máximas y tiene combustión completa.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "30",
+    "tema": "Color de la llama",
+    "pregunta": "Con baja proporción de oxígeno, las llamas son…",
+    "opciones": [
+      "Incoloras y no energéticas",
+      "Amarillas y oxidantes",
+      "Azules, reductoras y más energéticas"
+    ],
+    "correcta": 2,
+    "Explicación": "El manual indica: poco O2 → llamas azules, reductoras y más energéticas; mucho O2 → amarillas y oxidantes.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "31",
+    "tema": "Temperaturas de la llama",
+    "pregunta": "En la práctica, las temperaturas de la llama suelen situarse aproximadamente entre…",
+    "opciones": [
+      "1800 °C y 2200 °C",
+      "400 °C y 800 °C",
+      "2600 °C y 3200 °C"
+    ],
+    "correcta": 0,
+    "Explicación": "El texto señala 1800–2200 °C; la llama oxiacetilénica puede superar estos valores.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "32",
+    "tema": "Calor vs temperatura",
+    "pregunta": "Indique la opción correcta sobre calor y temperatura:",
+    "opciones": [
+      "El calor es una propiedad del cuerpo; la temperatura es un proceso",
+      "El calor es energía transferida por diferencia de temperatura; la temperatura mide el estado térmico",
+      "Ambos conceptos son equivalentes"
+    ],
+    "correcta": 1,
+    "Explicación": "El calor es transferencia de energía; la temperatura es una propiedad que refleja el estado térmico.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "33",
+    "tema": "Calor de combustión",
+    "pregunta": "El calor de combustión de una sustancia es…",
+    "opciones": [
+      "La energía necesaria para iniciar cualquier reacción química",
+      "La energía absorbida al pasar de sólido a líquido",
+      "El calor desprendido al reaccionar con oxígeno a volumen y presión constante"
+    ],
+    "correcta": 2,
+    "Explicación": "Se define como el calor liberado cuando reacciona con oxígeno a volumen y presión constante.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "34",
+    "tema": "Unidades de energía",
+    "pregunta": "Según el texto, 1 caloría equivale aproximadamente a…",
+    "opciones": [
+      "4,1868 julios",
+      "0,24 julios",
+      "1 vatio"
+    ],
+    "correcta": 0,
+    "Explicación": "Se indica la equivalencia: 1 cal = 4,1868 J (y 1 J ≈ 0,24 cal).",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "35",
+    "tema": "Potencia",
+    "pregunta": "¿Cuál es la relación correcta para el vatio (W) según el manual?",
+    "opciones": [
+      "1 W = 1 cal/s",
+      "1 W = 1 J/s",
+      "1 W = 1 N·m²"
+    ],
+    "correcta": 1,
+    "Explicación": "El vatio es potencia o flujo de energía: 1 W = 1 J por segundo.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "36",
+    "tema": "Calor específico",
+    "pregunta": "El calor específico se define como…",
+    "opciones": [
+      "La energía para romper enlaces químicos fuertes",
+      "El calor desprendido por una reacción completa",
+      "El calor necesario para elevar 1 ºC la temperatura de 1 g de sustancia"
+    ],
+    "correcta": 2,
+    "Explicación": "Capacidad de una sustancia para tomar energía: calor para elevar 1 ºC un gramo.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "37",
+    "tema": "Capacidad calorífica",
+    "pregunta": "La capacidad calorífica C de un cuerpo se calcula como…",
+    "opciones": [
+      "Masa × calor específico",
+      "Calor específico ÷ masa",
+      "Volumen × densidad"
+    ],
+    "correcta": 0,
+    "Explicación": "C = masa · calor específico, según el manual.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "38",
+    "tema": "Escalas de temperatura",
+    "pregunta": "¿Cuál es la fórmula para convertir de ºC a ºF que ofrece el texto?",
+    "opciones": [
+      "ºF = ºC + 273,15",
+      "ºF = ºC · 1,8 + 32",
+      "ºF = 5/9 (ºC – 32) + 273,15"
+    ],
+    "correcta": 1,
+    "Explicación": "Se indica explícitamente: ºF = ºC · 1,8 + 32.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "39",
+    "tema": "Efectos del calor",
+    "pregunta": "Se citan como efectos principales del calor sobre los cuerpos…",
+    "opciones": [
+      "Fusión y fisión",
+      "Evaporación y ionización",
+      "Dilatación y cambios de estado"
+    ],
+    "correcta": 2,
+    "Explicación": "El texto destaca dilatación y cambios de estado como efectos fundamentales.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "40",
+    "tema": "Cambios de estado",
+    "pregunta": "¿Cuál de los siguientes cambios se clasifica como regresivo en el texto?",
+    "opciones": [
+      "Condensación (licuefacción)",
+      "Vaporización",
+      "Fusión"
+    ],
+    "correcta": 0,
+    "Explicación": "Los regresivos desprenden calor; ejemplos: solidificación y condensación.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "41",
+    "tema": "Gases de combustión",
+    "pregunta": "Con déficit de oxígeno, ¿qué gas se incrementa en la combustión incompleta según el texto?",
+    "opciones": [
+      "Dióxido de carbono (CO2)",
+      "Monóxido de carbono (CO)",
+      "Ozono (O3)"
+    ],
+    "correcta": 1,
+    "Explicación": "El monóxido de carbono se forma cuando la combustión es incompleta por falta de oxígeno.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "42",
+    "tema": "CO (propiedades)",
+    "pregunta": "El monóxido de carbono (CO) es…",
+    "opciones": [
+      "Un gas con olor dulce en bajas concentraciones y no explosivo",
+      "Un gas pesado no inflamable",
+      "Un gas incoloro, más ligero que el aire, que arde con llama azul"
+    ],
+    "correcta": 2,
+    "Explicación": "Se describe como incoloro, más ligero que el aire, inflamable y explosivo; arde con llama azul.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "43",
+    "tema": "CO (efectos)",
+    "pregunta": "¿Cuál es el principal mecanismo de toxicidad del CO descrito en el texto?",
+    "opciones": [
+      "Forma carboxihemoglobina, reduciendo la capacidad de transporte de oxígeno",
+      "Irrita la piel generando cloracné",
+      "Ataca el vidrio y esmaltes"
+    ],
+    "correcta": 0,
+    "Explicación": "El CO se combina con la hemoglobina para formar COHb, impidiendo el transporte de O2 (afinidad ~260 veces mayor que el O2).",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "44",
+    "tema": "CO2",
+    "pregunta": "Seleccione la opción correcta sobre el dióxido de carbono (CO2):",
+    "opciones": [
+      "Es inflamable con amplio rango en aire",
+      "Es un gas no inflamable y asfixiante en altas concentraciones",
+      "Es más ligero que el aire"
+    ],
+    "correcta": 1,
+    "Explicación": "Se describe como no inflamable, más pesado que el aire y asfixiante en grandes concentraciones.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "45",
+    "tema": "HCN",
+    "pregunta": "El ácido cianhídrico (HCN) se caracteriza por…",
+    "opciones": [
+      "Ser más ligero que el aire y no inflamable",
+      "Ser no tóxico y no reaccionar con sales de cianuro",
+      "Ser explosivo en mezclas 5–40% con aire y tener olor a almendras amargas"
+    ],
+    "correcta": 2,
+    "Explicación": "El HCN (ácido prúsico) es explosivo en 5–40% y presenta olor a almendras amargas; es muy tóxico.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "46",
+    "tema": "H2S",
+    "pregunta": "¿Cuál es un riesgo típico del ácido sulfhídrico (H2S) descrito en el manual?",
+    "opciones": [
+      "Es más pesado que el aire y puede causar asfixia en espacios bajos y poco ventilados",
+      "No es inflamable y solo irrita levemente",
+      "Es inodoro a cualquier concentración"
+    ],
+    "correcta": 0,
+    "Explicación": "El H2S es inflamable, más pesado que el aire y muy tóxico; en lugares bajos y cerrados puede causar asfixia.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "47",
+    "tema": "NH3",
+    "pregunta": "El amoniaco (NH3)…",
+    "opciones": [
+      "Es un líquido incoloro no volátil y no inflamable",
+      "Es un gas incoloro de olor penetrante, inflamable en aire al 16–25 %",
+      "No es soluble en agua"
+    ],
+    "correcta": 1,
+    "Explicación": "Se describe como gas incoloro de olor penetrante, muy soluble e inflamable en el rango 16–25 % con el aire.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "48",
+    "tema": "Cloro",
+    "pregunta": "El cloro (Cl2) en altas concentraciones puede…",
+    "opciones": [
+      "Volverse incoloro y más ligero que el aire",
+      "Ser combustible y mantener llama estable",
+      "Actuar como asfixiante por espasmo laríngeo y tumefacción de mucosas"
+    ],
+    "correcta": 2,
+    "Explicación": "El cloro irrita intensamente mucosas y puede actuar como asfixiante por su acción sobre la laringe.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "49",
+    "tema": "Clasificación de fuegos",
+    "pregunta": "¿Qué define a los fuegos de clase D según el manual?",
+    "opciones": [
+      "Fuegos originados por metales",
+      "Fuegos de líquidos o sólidos de bajo punto de fusión",
+      "Fuegos de gases"
+    ],
+    "correcta": 0,
+    "Explicación": "Los de clase D son fuegos de metales; requieren agentes específicos y agua suele estar prohibida.",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+  {
+    "id": "50",
+    "tema": "Evolución del incendio",
+    "pregunta": "¿Cómo se denomina la fase peligrosa en la que disminuye el oxígeno y se acumulan gases inflamables, anticipando la CSG?",
+    "opciones": [
+      "Extinción",
+      "Fase latente",
+      "Propagación"
+    ],
+    "correcta": 1,
+    "Explicación": "El texto denomina ‘fase latente’ a esa etapa previa a la combustión súbita generalizada (CSG).",
+    "Categoría": "Bomberos (específico)",
+    "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+    "Referencia": "Ayuntamiento de Madrid"
+  },
+   {
+      "id": "51",
+      "tema": "Reacciones: concepto",
+      "pregunta": "Según el texto, ¿cómo se define una reacción en este contexto?",
+      "opciones": [
+        "Como el cambio que experimenta un elemento o compuesto",
+        "Como el aumento de temperatura de un cuerpo",
+        "Como la mezcla física de dos sustancias sin cambios"
+      ],
+      "correcta": 0,
+      "Explicación": "Una reacción es el cambio que experimenta un elemento o compuesto (ejemplo: combustión).",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "52",
+      "tema": "Reacciones físicas",
+      "pregunta": "En una reacción física, ¿qué ocurre con las moléculas de reactivos y productos?",
+      "opciones": [
+        "Se transforman en moléculas distintas",
+        "Son iguales: no se forma una sustancia nueva",
+        "Se convierten en átomos libres"
+      ],
+      "correcta": 1,
+      "Explicación": "Los cambios físicos modifican propiedades/estado, pero las moléculas de reactivos y productos son iguales.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "53",
+      "tema": "Reacciones químicas",
+      "pregunta": "El ejemplo 2C + O2 → 2CO2 del texto ilustra que…",
+      "opciones": [
+        "Se produce una transformación nuclear",
+        "No hay cambio químico; solo cambio de estado",
+        "Los elementos se conservan, pero se forma una sustancia nueva"
+      ],
+      "correcta": 2,
+      "Explicación": "En reacciones químicas se conservan los elementos pero cambia la sustancia (se forma CO2).",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "54",
+      "tema": "Reacciones nucleares",
+      "pregunta": "¿Qué tipo de radiaciones cita el texto como características de fenómenos nucleares?",
+      "opciones": [
+        "Alfa, beta y gamma",
+        "Microondas y ultravioleta",
+        "Infrarroja y visible"
+      ],
+      "correcta": 0,
+      "Explicación": "Se indica que en radiación nuclear son características las partículas alfa y beta y la radiación gamma.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "55",
+      "tema": "Nuclear vs química",
+      "pregunta": "¿Cuál es una diferencia indicada entre reacciones químicas y nucleares?",
+      "opciones": [
+        "Las químicas no implican electrones",
+        "Las nucleares no dependen en general de temperatura, presión o catalizadores",
+        "Las nucleares solo absorben pequeñas cantidades de energía"
+      ],
+      "correcta": 1,
+      "Explicación": "La tabla compara que las velocidades nucleares generalmente no se ven afectadas por T, P o catalizadores.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "56",
+      "tema": "Aceleración de partículas",
+      "pregunta": "¿Qué partículas no pueden acelerarse con campos eléctricos por su carácter neutro, según el texto?",
+      "opciones": [
+        "Los electrones",
+        "Los protones",
+        "Los neutrones"
+      ],
+      "correcta": 2,
+      "Explicación": "Se explica que las partículas con carga se aceleran con campos eléctricos; los neutrones no.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "57",
+      "tema": "Fisión: reacción en cadena",
+      "pregunta": "En la fisión nuclear, ¿qué posibilita la reacción en cadena?",
+      "opciones": [
+        "La emisión de varios neutrones que inducen nuevas fisiones",
+        "El exceso de electrones libres",
+        "La presencia de catalizadores metálicos"
+      ],
+      "correcta": 0,
+      "Explicación": "Cada fisión emite 2–3 neutrones que pueden fisionar otros núcleos, multiplicando la reacción.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "58",
+      "tema": "Fusión: energía emitida",
+      "pregunta": "La fusión nuclear suele acompañarse de emisión de…",
+      "opciones": [
+        "Luz visible exclusivamente",
+        "Rayos gamma y energía cinética de partículas",
+        "Neutrones térmicos sin energía"
+      ],
+      "correcta": 1,
+      "Explicación": "Se indica emisión de rayos gamma y energía cinética de las partículas emitidas en la fusión.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "59",
+      "tema": "Endo vs exo",
+      "pregunta": "Señale la correcta sobre el balance energético resumido en el texto:",
+      "opciones": [
+        "Ambas situaciones son exotérmicas",
+        "Disminución de energía interna → reacción endotérmica",
+        "Aumento de energía interna → reacción endotérmica"
+      ],
+      "correcta": 2,
+      "Explicación": "Si aumenta la energía interna, la reacción ha absorbido energía: endotérmica.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "60",
+      "tema": "Ejemplo endotérmico",
+      "pregunta": "El texto cita como ejemplo de reacción endotérmica espontánea…",
+      "opciones": [
+        "La disolución de la sal en agua",
+        "La combustión del metano en aire",
+        "La oxidación del hierro a óxido"
+      ],
+      "correcta": 0,
+      "Explicación": "Se menciona que, aunque menos frecuentes, hay endotérmicas espontáneas como la disolución de sal.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "61",
+      "tema": "Normas sobre fuego",
+      "pregunta": "¿Qué norma europea citada anula a efectos de definiciones la UNE 23026 en Europa?",
+      "opciones": [
+        "ISO 7010",
+        "UNE-EN ISO 13943:2001",
+        "UNE 23500"
+      ],
+      "correcta": 1,
+      "Explicación": "Se indica que la UNE-EN ISO 13943:2001 sustituye la definición aunque la UNE 23026 se sigue usando en España para 'fuego'.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "62",
+      "tema": "Combustión: rasgos",
+      "pregunta": "¿Cuál NO es una característica listada de la combustión?",
+      "opciones": [
+        "Es un proceso redox",
+        "Es fuertemente exotérmica",
+        "Siempre requiere llamas visibles"
+      ],
+      "correcta": 2,
+      "Explicación": "El texto indica que puede no haber llamas (p. ej., incandescencia). Sí es exotérmica y redox.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "63",
+      "tema": "Fase de combustión",
+      "pregunta": "Según el documento, la combustión en fase sólida generalmente…",
+      "opciones": [
+        "Produce incandescencia",
+        "No produce calor",
+        "Se da con ondas de choque"
+      ],
+      "correcta": 0,
+      "Explicación": "Se afirma que la combustión en fase sólida generalmente produce incandescencia.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "64",
+      "tema": "Combustión con llama",
+      "pregunta": "La combustión con llama se representa con un tetraedro cuyos lados corresponden a…",
+      "opciones": [
+        "Los tres estados de la materia",
+        "Los cuatro requisitos básicos de la combustión",
+        "Las tres zonas de la llama"
+      ],
+      "correcta": 1,
+      "Explicación": "El texto remite al 'tetraedro del fuego' con cuatro requisitos básicos para la combustión.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "65",
+      "tema": "Combustión latente",
+      "pregunta": "¿Cómo se evidencia típicamente la combustión latente?",
+      "opciones": [
+        "Por detonación súbita",
+        "Por una llama azul muy luminosa",
+        "Por aumento de temperatura o por humo, sin luz visible"
+      ],
+      "correcta": 2,
+      "Explicación": "Se describe como oxidación lenta sin llama, que se revela por temperatura y humo.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "66",
+      "tema": "Incandescente (norma)",
+      "pregunta": "¿Qué indica la ISO citada sobre la combustión incandescente?",
+      "opciones": [
+        "Que es una combustión en fase sólida sin llama pero con emisión de luz",
+        "Que es una combustión exclusivamente en fase líquida",
+        "Que no emite luz en ningún caso"
+      ],
+      "correcta": 0,
+      "Explicación": "La ISO 13943/13493 (según el pasaje) la define sin llama pero con emisión luminosa desde la zona de combustión.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "67",
+      "tema": "Propagación (premexcla)",
+      "pregunta": "Las combustiones de propagación también se denominan…",
+      "opciones": [
+        "De aportación",
+        "De premezcla",
+        "Espontáneas"
+      ],
+      "correcta": 1,
+      "Explicación": "El texto equipara combustiones de propagación con combustiones de premezcla.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "68",
+      "tema": "Velocidad de combustión",
+      "pregunta": "Una combustión lenta se asocia a…",
+      "opciones": [
+        "Más metros por segundo y deflagración",
+        "Más kilómetros por segundo y onda de choque",
+        "Menos centímetros por segundo y poco aporte de oxígeno"
+      ],
+      "correcta": 2,
+      "Explicación": "Se define como 'menos centímetros por segundo' con poco O₂.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "69",
+      "tema": "Explosión",
+      "pregunta": "El documento define una explosión como…",
+      "opciones": [
+        "Súbita liberación de gas a alta presión que genera onda de choque",
+        "Cualquier aumento lento de volumen por calor",
+        "Oxidación sin emisión de gases"
+      ],
+      "correcta": 0,
+      "Explicación": "Se trata de una liberación suficientemente rápida para generar onda de choque.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "70",
+      "tema": "Deflagración/Detonación",
+      "pregunta": "¿Cuál es la diferencia señalada entre deflagración y detonación?",
+      "opciones": [
+        "Deflagración: en fase sólida; Detonación: en fase gaseosa",
+        "Deflagración: subsónica; Detonación: sónica o supersónica",
+        "Deflagración: endotérmica; Detonación: exotérmica"
+      ],
+      "correcta": 1,
+      "Explicación": "Se define por la velocidad del frente de combustión: subsónica vs sónica/supersónica (con onda de choque).",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "71",
+      "tema": "Conservación de la materia",
+      "pregunta": "Sobre los productos de combustión, el texto enfatiza que…",
+      "opciones": [
+        "Siempre disminuye el peso total",
+        "Se destruye parte de la materia en forma de humo",
+        "La materia no se destruye; los elementos se transforman"
+      ],
+      "correcta": 2,
+      "Explicación": "Se recuerda el principio: 'la materia ni se crea ni se destruye, solo se transforma'.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "72",
+      "tema": "Humo: definición",
+      "pregunta": "El humo se compone de…",
+      "opciones": [
+        "Partículas sólidas y líquidas en suspensión (principalmente vapor de agua)",
+        "Solo de gas carbónico",
+        "Aire caliente sin partículas"
+      ],
+      "correcta": 0,
+      "Explicación": "Se define como partículas sólidas y líquidas en suspensión; con calor y oxígeno adecuados puede ser inflamable.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "73",
+      "tema": "Hollín",
+      "pregunta": "El texto denomina hollín a…",
+      "opciones": [
+        "Residuo inorgánico de combustión completa",
+        "Polvo rico en carbono producido en combustiones incompletas",
+        "Aglomerado sólido de residuos fundidos"
+      ],
+      "correcta": 1,
+      "Explicación": "Hollín: partículas carbonosas de combustiones incompletas; cenizas y escorias se definen aparte.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "74",
+      "tema": "Cenizas vs escorias",
+      "pregunta": "¿Cuál es la descripción correcta según el texto?",
+      "opciones": [
+        "Cenizas: aglomerado sólido fundido de residuos",
+        "Escorias: polvo fino de combustión incompleta",
+        "Cenizas: residuos inorgánicos en polvo de combustión completa"
+      ],
+      "correcta": 2,
+      "Explicación": "Cenizas: residuos inorgánicos en polvo tras combustión completa; escorias: aglomerados sólidos de residuos.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "75",
+      "tema": "Riesgos del humo",
+      "pregunta": "Señale una afirmación correcta sobre el humo en incendios:",
+      "opciones": [
+        "Es el principal factor de riesgo y puede llegar a ser inflamable y/o explosivo",
+        "No afecta a la visibilidad",
+        "Siempre permite identificar con precisión el material en combustión por su color"
+      ],
+      "correcta": 0,
+      "Explicación": "Dificulta visión, bloquea luz, y puede ser inflamable/explosivo; el color no identifica con precisión el combustible.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "76",
+      "tema": "Líquidos inflamables",
+      "pregunta": "Según el documento, los líquidos inflamables suelen emitir…",
+      "opciones": [
+        "Humo blanco inodoro",
+        "Denso humo negro",
+        "Humo violeta por yodo"
+      ],
+      "correcta": 1,
+      "Explicación": "En igualdad de condiciones, emiten por lo general un denso humo negro.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "77",
+      "tema": "Llamas y fase gaseosa",
+      "pregunta": "El texto afirma que las llamas se producen siempre…",
+      "opciones": [
+        "En la fase líquida exclusivamente",
+        "En la fase sólida",
+        "En la fase gaseosa"
+      ],
+      "correcta": 2,
+      "Explicación": "Los sólidos arden con llama al descomponerse por pirólisis y emitir gases; la llama es fenómeno gaseoso.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "78",
+      "tema": "Excepción sin llama",
+      "pregunta": "Se pone un ejemplo de combustible que puede arder sin llama:",
+      "opciones": [
+        "El coque",
+        "El metano",
+        "La gasolina"
+      ],
+      "correcta": 0,
+      "Explicación": "Se indica como excepción que el coque puede presentar combustión sin llamas.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "79",
+      "tema": "Incandescencia",
+      "pregunta": "La radiación luminosa emitida en combustiones sin llama se denomina…",
+      "opciones": [
+        "Fosforescencia",
+        "Incandescencia o ascuas",
+        "Fluorescencia"
+      ],
+      "correcta": 1,
+      "Explicación": "Se explica que en combustiones sin llama la radiación se conoce como incandescencia o ascuas.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "80",
+      "tema": "Zonas de la llama",
+      "pregunta": "¿Cuál es la descripción correcta de la zona media de la llama?",
+      "opciones": [
+        "Fría y oscura; no hay combustión",
+        "Poco luminosa; máxima temperatura y combustión completa",
+        "Muy luminosa; por falta de oxígeno la combustión es incompleta"
+      ],
+      "correcta": 2,
+      "Explicación": "Zona media: muy luminosa por falta de oxígeno; combustión incompleta.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "81",
+      "tema": "Zona interna",
+      "pregunta": "En la zona interna de la llama…",
+      "opciones": [
+        "No hay combustión por falta de oxígeno",
+        "La combustión es completa y la temperatura máxima",
+        "Se observan ondas de choque"
+      ],
+      "correcta": 0,
+      "Explicación": "La zona interna es fría y oscura; no hay combustión por falta de oxígeno.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "82",
+      "tema": "Color de la llama",
+      "pregunta": "Una alta proporción de oxígeno produce llamas…",
+      "opciones": [
+        "Azules y reductor as",
+        "Amarillas y oxidantes",
+        "Incoloras y no energéticas"
+      ],
+      "correcta": 1,
+      "Explicación": "Elevado O₂: llamas amarillas, oxidantes; bajo O₂: azules, reductoras y más energéticas.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "83",
+      "tema": "Calor: definición",
+      "pregunta": "El calor, en términos del documento, es…",
+      "opciones": [
+        "La energía cinética media de las moléculas",
+        "Una propiedad intrínseca del cuerpo independiente del entorno",
+        "Un proceso de transferencia de energía por diferencia de temperatura"
+      ],
+      "correcta": 2,
+      "Explicación": "Se define el calor como proceso de transferencia; la temperatura es la propiedad asociada al estado térmico.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "84",
+      "tema": "Energía calorífica: categorías",
+      "pregunta": "¿Cuál NO figura entre las cinco categorías de la energía calorífica citadas?",
+      "opciones": [
+        "Hidráulica",
+        "Química",
+        "Nuclear"
+      ],
+      "correcta": 0,
+      "Explicación": "Se listan eléctrica, mecánica, química, nuclear y solar; 'hidráulica' no aparece.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "85",
+      "tema": "Conductividad calorífica",
+      "pregunta": "La conductividad calorífica se define como…",
+      "opciones": [
+        "La energía necesaria para iniciar una combustión",
+        "La propiedad de transmitir calor a través de los cuerpos",
+        "La potencia térmica liberada por unidad de tiempo"
+      ],
+      "correcta": 1,
+      "Explicación": "Propiedad de los cuerpos de transmitir calor a través de ellos.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "86",
+      "tema": "Unidad de energía",
+      "pregunta": "Según el texto, la unidad de energía en el Sistema Internacional es…",
+      "opciones": [
+        "El wattio (W)",
+        "La caloría (cal)",
+        "El julio (J)"
+      ],
+      "correcta": 2,
+      "Explicación": "Se indica que en uso científico la unidad de energía es el julio; la caloría está en desuso como unidad SI.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "87",
+      "tema": "Conversión Kelvin-Celsius",
+      "pregunta": "La conversión de Kelvin a Celsius indicada es…",
+      "opciones": [
+        "ºC = K – 273,15",
+        "ºC = K × 1,8 + 32",
+        "K = ºC – 273,15"
+      ],
+      "correcta": 0,
+      "Explicación": "El texto especifica ºC = K – 273,15 y K = ºC + 273,15.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "88",
+      "tema": "Cero absoluto",
+      "pregunta": "¿Qué se afirma sobre el cero absoluto en la escala Kelvin?",
+      "opciones": [
+        "Equivale a 0 °C",
+        "Corresponde a la ausencia de energía cinética de las moléculas",
+        "Es el punto en el que el agua hierve"
+      ],
+      "correcta": 1,
+      "Explicación": "En el cero absoluto las moléculas quedan inmóviles (energía cinética nula).",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "89",
+      "tema": "Dilatación: concepto",
+      "pregunta": "La dilatación se define como…",
+      "opciones": [
+        "Cambio de fase sólido-líquido exclusivamente",
+        "Disminución del volumen por enfriamiento",
+        "Aumento de volumen que experimentan los cuerpos al ser calentados"
+      ],
+      "correcta": 2,
+      "Explicación": "Se enuncian dilatación lineal, superficial y cúbica como efectos del calor.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "90",
+      "tema": "Agua: anomalía",
+      "pregunta": "¿Qué excepción se menciona respecto a la dilatación?",
+      "opciones": [
+        "El agua se dilata al descender de 4 °C a 0 °C",
+        "El acero no se dilata con el calor",
+        "Los gases no se dilatan por presión"
+      ],
+      "correcta": 0,
+      "Explicación": "Se cita como excepción importante que el agua se dilata al bajar de 4 °C a 0 °C.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "91",
+      "tema": "Cambios de estado",
+      "pregunta": "¿Cuál es un cambio de estado progresivo según el texto?",
+      "opciones": [
+        "Condensación",
+        "Sublimación",
+        "Solidificación"
+      ],
+      "correcta": 1,
+      "Explicación": "Progresivos (absorben calor): fusión, vaporización y sublimación.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "92",
+      "tema": "Cambios regresivos",
+      "pregunta": "¿Qué cambio se clasifica como regresivo?",
+      "opciones": [
+        "Sublimación",
+        "Vaporización",
+        "Condensación (licuefacción)"
+      ],
+      "correcta": 2,
+      "Explicación": "Regresivos (desprenden calor): solidificación, condensación y sublimación regresiva.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "93",
+      "tema": "CO: rango de explosividad",
+      "pregunta": "El monóxido de carbono es explosivo en aire aproximadamente entre…",
+      "opciones": [
+        "12,5 % y 74,2 %",
+        "1 % y 5 %",
+        "40 % y 90 %"
+      ],
+      "correcta": 0,
+      "Explicación": "El texto da el rango de explosividad del CO en aire entre 12,5 % y 74,2 %.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "94",
+      "tema": "CO: afinidad Hb",
+      "pregunta": "¿Qué relación de afinidad con la hemoglobina se cita para el CO?",
+      "opciones": [
+        "≈ 26 veces menor que el oxígeno",
+        "≈ 260 veces mayor que el oxígeno",
+        "≈ igual que el oxígeno"
+      ],
+      "correcta": 1,
+      "Explicación": "Se indica afinidad unas 260 veces mayor que el O₂ para formar carboxihemoglobina.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "95",
+      "tema": "CO2: características",
+      "pregunta": "Marque la opción correcta sobre el CO2 según el texto:",
+      "opciones": [
+        "Tiene olor dulce intenso a bajas concentraciones",
+        "Es inflamable y más ligero que el aire",
+        "No es inflamable y es más pesado que el aire (densidad relativa ≈ 1,52)"
+      ],
+      "correcta": 2,
+      "Explicación": "Se describe como no inflamable, incoloro, con densidad relativa ~1,52 y asfixiante en altas concentraciones.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "96",
+      "tema": "HCN: mecanismo",
+      "pregunta": "El cianuro actúa principalmente…",
+      "opciones": [
+        "Inhibiendo la citocromooxidasa y provocando anoxia química",
+        "Desplazando al oxígeno de la hemoglobina por afinidad",
+        "Formando ácido carbónico en sangre"
+      ],
+      "correcta": 0,
+      "Explicación": "El CN se une al Fe de la citocromooxidasa e impide la respiración celular (anoxia química).",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "97",
+      "tema": "H2S: olor y toxicidad",
+      "pregunta": "Sobre el H2S, ¿qué afirma el documento?",
+      "opciones": [
+        "No es inflamable y solo irrita levemente",
+        "Su olor a 'huevo podrido' puede desaparecer por parálisis olfatoria a ≳100 ppm",
+        "Es más ligero que el aire y se disipa hacia zonas altas"
+      ],
+      "correcta": 1,
+      "Explicación": "Es inflamable, más pesado que el aire; a concentraciones altas paraliza el olfato y es extremadamente nocivo.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "98",
+      "tema": "NH3: propiedades",
+      "pregunta": "El amoniaco (NH3) se describe como…",
+      "opciones": [
+        "Gas incoloro sin olor y no soluble",
+        "Líquido incoloro no volátil y no inflamable",
+        "Gas incoloro de olor penetrante, muy soluble e inflamable al 16–25 % en aire"
+      ],
+      "correcta": 2,
+      "Explicación": "A temperatura ambiente es gas incoloro, olor penetrante, muy soluble e inflamable en ese rango con el aire.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "99",
+      "tema": "Formaldehído",
+      "pregunta": "¿Cuál es una afirmación correcta sobre el formaldehído (metanal)?",
+      "opciones": [
+        "Su disolución acuosa al 40 % se denomina formol",
+        "Es un alcohol de fórmula CH3OH",
+        "No es inflamable ni volátil"
+      ],
+      "correcta": 0,
+      "Explicación": "El metanal (H2C=O) es muy volátil e inflamable; su disolución al 40 % es el formol.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    },
+    {
+      "id": "100",
+      "tema": "Cloro: mezclas peligrosas",
+      "pregunta": "El cloro (Cl2) forma mezclas inflamables/explosivas con…",
+      "opciones": [
+        "Nitrógeno molecular",
+        "Hidrógeno y algunos compuestos orgánicos",
+        "Dióxido de carbono"
+      ],
+      "correcta": 1,
+      "Explicación": "El texto indica que el cloro forma mezclas inflamables y explosivas con hidrógeno y con ciertos compuestos orgánicos.",
+      "Categoría": "Bomberos (específico)",
+      "Tema": "2.1 TEORÍA DEL FUEGO.pdf",
+      "Referencia": "Ayuntamiento de Madrid"
+    }
+  ]

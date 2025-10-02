@@ -1,0 +1,26 @@
+<div class="header">
+  <button id="back-btn">Volver</button>
+  <div class="user-info">
+    <span id="user-email"></span>
+    <button id="logout-btn">Cerrar sesión</button>
+  </div>
+</div>
+
+<div id="app-content" class="main-container">
+  <h1 id="opposition-title">Banco de Preguntas</h1>
+
+  <div class="card">
+    <div class="filters-container" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px;">
+      <div>
+        <label for="tema-filter">Filtrar por tema</label>
+        <select id="tema-filter"><option value="todos">Todos</option></select>
+      </div>
+      <div>
+        <label for="search-input">Buscar texto</label>
+        <input id="search-input" placeholder="palabra clave">
+      </div>
+    </div>
+  </div>
+
+  <ul id="banco-preguntas-list" class="item-list"></ul>
+</div>

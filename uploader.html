@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Uploader de Preguntas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root{--ok:#137333;--warn:#b06b00;--err:#b00020;--primary:#1a73e8}
+    body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:20px}
+    h1{margin:0 0 10px}
+    .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+    select,button,input{font-size:16px;padding:8px 12px}
+    button{cursor:pointer}
+    #log{white-space:pre-wrap;background:#f6f6f8;border:1px solid #e3e3e8;border-radius:8px;padding:12px;min-height:160px}
+    .ok{color:var(--ok)} .warn{color:var(--warn)} .err{color:var(--err)}
+    .progress{height:8px;background:#eee;border-radius:99px;overflow:hidden;margin:6px 0 14px}
+    .bar{height:100%;width:0;background:var(--primary);transition:width .25s}
+    small.muted{color:#777}
+  </style>
+</head>
+<body>
+  <h1>Uploader de Preguntas</h1>
+
+  <div class="row">
+    <label for="opp">Oposición:</label>
+    <select id="opp">
+      <option value="cadiz">Cádiz</option>
+      <option value="madrid">Madrid</option>
+      <option value="albacete">Albacete</option>
+    </select>
+
+    <button id="upload-btn" onclick="startUpload()">Subir preguntas</button>
+    <button id="diag-btn" onclick="runDiag()">Diagnóstico</button>
+
+    <label style="display:flex;align-items:center;gap:6px;margin-left:10px">
+      <input type="checkbox" id="reassign" checked />
+      Reasignar ID si hay duplicados
+    </label>
+  </div>
+
+  <small class="muted">
+    Lee <code>preguntas_&lt;oposición&gt;.json</code> del proyecto y sube cada pregunta a Firestore usando su
+    <b>id</b> como <i>docId</i>. Para Madrid el validador espera <b>3</b> opciones; para el resto <b>4</b>.
+  </small>
+
+  <div class="progress"><div id="bar" class="bar"></div></div>
+  <div id="log"></div>
+
+  <!-- Firebase v8 -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+  <script>
+  // ========= Config Firebase =========
+  const firebaseConfig = {
+    apiKey: "AIzaSyD9upjL3TbsQoE--wAiTtdW7ztssZGgE9w",
+    authDomain: "halligantest.firebaseapp.com",
+    projectId: "halligantest",
+    storageBucket: "halligantest.firebasestorage.app",
+    messagingSenderId: "852038922281",
+    appId: "1:852038922281:web:06e297c951e74d9cad2c38"
+  };
+  if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+  const auth = firebase.auth();
+  const db   = firebase.firestore();
+
+  // ========= Utils UI =========
+  const $ = id => document.getElementById(id);
+  const logEl = $("log"), barEl = $("bar");
+  function log(msg, cls){
+    const d=document.createElement("div");
+    if (cls) d.className = cls;
+    d.textContent = msg;
+    logEl.appendChild(d);
+    logEl.scrollTop = logEl.scrollHeight;
+    console[cls==="err"?"error":cls==="warn"?"warn":"log"](msg);
+  }
+  function setProgress(done, total){
+    const pct = total>0 ? Math.round(done/total*100) : 0;
+    barEl.style.width = pct + "%";
+  }
+  window.addEventListener('error', e => log('ERROR GLOBAL: ' + (e.message || e), 'err'));
+
+  // ========= Ayudas JSON robusto/normalización =========
+  function expectedOptions(opp){ return opp==="madrid" ? 3 : 4; }
+
+  function cleanJsonText(txt){
+    // quita BOM, comentarios y comas finales
+    txt = txt.replace(/^\uFEFF/, "");                 // BOM
+    txt = txt.replace(/\/\*[\s\S]*?\*\//g, "");       // /* ... */
+    txt = txt.replace(/(^|\s)\/\/.*$/gm, "");         // // ...
+    // comas finales antes de ] o }
+    txt = txt.replace(/,\s*([}\]])/g, "$1");
+    return txt;
+  }
+  function safeParseJson(txt){
+    try { return {data: JSON.parse(cleanJsonText(txt))}; }
+    catch(e){ return {error: e}; }
+  }
+
+  function hashId(s){
+    let h=5381; for (let i=0;i<s.length;i++){ h=((h<<5)+h)+s.charCodeAt(i); h|=0; }
+    return (h>>>0).toString(16).slice(0,8);
+  }
+
+  // Acepta opciones como array o como objeto {a,b,c[,d]}; correcta como índice o letra
+  function normalizeQuestion(q, opp){
+    const out = {};
+    out.pregunta = (q.pregunta||"").toString().trim();
+
+    // categoria/categoría
+    out.categoria = q.categoria ?? q["categoría"] ?? "";
+
+    // tema / referencia / explicación
+    out.tema        = q.tema ?? "";
+    out.explicacion = q.explicacion ?? q["explicación"] ?? "";
+    out.referencia  = q.referencia ?? "";
+
+    // opciones
+    const exp = expectedOptions(opp);
+    let ops = [];
+    if (Array.isArray(q.opciones)) {
+      ops = q.opciones.map(x => (x??"").toString().trim());
+    } else if (q.opciones && typeof q.opciones === "object") {
+      // respeta orden a,b,c,d si existen
+      const keys = ["a","b","c","d"].slice(0, exp);
+      ops = keys.map(k => (q.opciones[k] ?? "").toString().trim());
+    }
+    out.opciones = ops;
+
+    // correcta -> índice 0..N-1
+    let cor = q.correcta;
+    if (typeof cor === "string") {
+      const m = cor.trim().toLowerCase();
+      const map = {a:0,b:1,c:2,d:3};
+      if (m in map) cor = map[m];
+    }
+    out.correcta = Number.isInteger(cor) ? cor : -1;
+
+    // id
+    out.id = (q.id || "").toString().trim();
+    if (!out.id) {
+      const base = out.pregunta.toLowerCase().slice(0,50).replace(/\s+/g,"_");
+      out.id = `${opp}_${hashId(base)}`;
+    }
+    return out;
+  }
+
+  function validateQuestions(opp, arr, reassignIds){
+    const issues = [];
+    const ok = [];
+    const seenIds = new Set();
+    const exp = expectedOptions(opp);
+
+    for (let i=0;i<arr.length;i++){
+      let p = normalizeQuestion(arr[i], opp);
+
+      if (!p.pregunta) { issues.push(`Fila ${i}: 'pregunta' vacío`); continue; }
+      if (!Array.isArray(p.opciones) || p.opciones.length !== exp){
+        issues.push(`Fila ${i}: número de 'opciones' = ${p.opciones.length}, esperado ${exp}`); continue;
+      }
+      if (p.opciones.some(x => !x)) { issues.push(`Fila ${i}: alguna opción está vacía`); continue; }
+      if (p.correcta < 0 || p.correcta >= exp) { issues.push(`Fila ${i}: 'correcta' fuera de rango`); continue; }
+
+      // IDs duplicados
+      if (seenIds.has(p.id)){
+        if (reassignIds){
+          const salt = hashId(p.pregunta + "_" + i);
+          p.id = `${opp}_${salt}`;
+          issues.push(`Fila ${i}: id duplicado; reasignado -> ${p.id}`);
+        } else {
+          issues.push(`Fila ${i}: id duplicado ${p.id}`); continue;
+        }
+      }
+      seenIds.add(p.id);
+      ok.push(p);
+    }
+    return {ok, issues};
+  }
+
+  // ========= Auth & Firestore =========
+  function ensureLogin(){
+    return new Promise(resolve=>{
+      auth.onAuthStateChanged(async (user)=>{
+        if (user) return resolve(user);
+        const email = prompt("Email (admin):");
+        const pass  = prompt("Contraseña:");
+        try { await auth.signInWithEmailAndPassword(email, pass); resolve(auth.currentUser); }
+        catch(e){ log("Error al iniciar sesión: " + (e.message||e), "err"); resolve(null); }
+      });
+    });
+  }
+
+  async function ensureOppDoc(opp){
+    const defaults = { cadiz:"Consorcio de Bomberos de Cádiz", madrid:"Ayuntamiento de Madrid", albacete:"Diputación de Albacete" };
+    const ref = db.collection("oppositions").doc(opp);
+    const snap = await ref.get();
+    if (!snap.exists){
+      await ref.set({ name: defaults[opp] || opp }, { merge:true });
+      log(`Creado doc raíz /oppositions/${opp}`, "ok");
+    }
+  }
+
+  async function uploadBatch(opp, questions){
+    const col = db.collection("oppositions").doc(opp).collection("questions");
+    const chunk = 400;
+    let done = 0;
+    for (let i=0;i<questions.length;i+=chunk){
+      const batch = db.batch();
+      const part = questions.slice(i,i+chunk);
+      part.forEach(q => batch.set(col.doc(q.id), q, {merge:true}));
+      await batch.commit();
+      done += part.length;
+      setProgress(done, questions.length);
+      log(`Subidas ${done}/${questions.length}`, "ok");
+    }
+  }
+
+  // ========= Flujo botones =========
+  async function runDiag(){
+    logEl.innerHTML = ""; setProgress(0,100);
+    log("Diagnóstico iniciado…");
+    const opp = $("opp").value;
+    try{
+      const file = `preguntas_${opp}.json`;
+      log(`Probando fetch de ${file}…`);
+      const r = await fetch(file, {cache:"no-store"});
+      log(`→ status: ${r.status}`);
+      const txt = await r.text();
+      const parsed = safeParseJson(txt);
+      if (parsed.error){
+        log("✖ Error leyendo JSON: " + parsed.error.message, "err");
+        log("Pista: guarda el archivo como UTF-8 sin BOM, sin comentarios ni comas finales.", "warn");
+        return;
+      }
+      const arr = parsed.data;
+      log(`→ array: ${Array.isArray(arr)}; elementos: ${arr.length}`, "ok");
+      const {ok, issues} = validateQuestions(opp, arr, $("reassign").checked);
+      log(`Prevalidación: OK=${ok.length} | incidencias=${issues.length}`, issues.length ? "warn":"ok");
+    }catch(e){
+      log("✖ Error de diagnóstico: " + (e.message||e), "err");
+    }
+  }
+
+  async function startUpload(){
+    logEl.innerHTML = ""; setProgress(0,100);
+    log("Click en Subir preguntas recibido ✅");
+    const opp = $("opp").value;
+    try{
+      const user = await ensureLogin();
+      if (!user) return;
+      log(`Autenticado como ${user.email}`, "ok");
+
+      const path = `preguntas_${opp}.json`;
+      log(`Leyendo ${path}…`);
+      const resp = await fetch(path, {cache:"no-store"});
+      if (!resp.ok){ log(`No se pudo leer ${path} (status ${resp.status})`, "err"); return; }
+      const txt = await resp.text();
+      const parsed = safeParseJson(txt);
+      if (parsed.error){ log("Error leyendo JSON: " + parsed.error.message, "err"); return; }
+      const arr = parsed.data;
+      if (!Array.isArray(arr) || arr.length===0){ log("El archivo no es un array o está vacío.", "err"); return; }
+      log(`Leídas ${arr.length} preguntas.`);
+
+      const {ok, issues} = validateQuestions(opp, arr, $("reassign").checked);
+      if (issues.length){
+        log(`Se encontraron ${issues.length} incidencias (mostrando hasta 30):`, "warn");
+        issues.slice(0,30).forEach(x=>log(" • " + x, "warn"));
+        if (issues.length>30) log(`…y ${issues.length-30} más`, "warn");
+      }
+      if (!ok.length){ log("No hay preguntas válidas para subir.", "err"); return; }
+
+      await ensureOppDoc(opp);
+      log("Subiendo a Firestore en lotes…");
+      await uploadBatch(opp, ok);
+      log(`🎉 ¡Listo! Subidas ${ok.length} preguntas a oppositions/${opp}/questions`, "ok");
+    }catch(e){
+      log("Error: " + (e.message||e), "err");
+    }
+  }
+
+  // Exponer a botones inline
+  window.startUpload = startUpload;
+  window.runDiag = runDiag;
+
+  // Marca de vida
+  log("Uploader listo. Si no ves este mensaje, revisa los <script>.", "ok");
+  </script>
+</body>
+</html>

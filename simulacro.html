@@ -1,0 +1,25 @@
+<div class="main-container">
+  <div class="header">
+    <button id="back-btn">← Volver al Menú</button>
+    <span id="user-email"></span>
+    <button id="logout-btn">Cerrar Sesión</button>
+  </div>
+
+  <div id="app-content">
+    <h1 id="opposition-title">Simulacro de Examen</h1>
+
+    <div class="simulacro-controls">
+      <p>Genera un simulacro de examen basado en las condiciones reales de la oposición.</p>
+      <button id="generate-simulacro-btn">Generar Nuevo Simulacro</button>
+      <button id="download-pdf-btn" class="hidden">Descargar PDF</button>
+    </div>
+
+    <div id="simulacro-questions-list"></div>
+
+    <!-- Hoja de respuestas (se rellena desde JS; oculta en pantalla) -->
+    <div id="answer-key" style="display:none; margin-top:50px;">
+      <h2>Hoja de Respuestas</h2>
+      <ol id="answer-list"></ol>
+    </div>
+  </div>
+</div>
